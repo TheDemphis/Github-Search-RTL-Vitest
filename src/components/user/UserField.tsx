@@ -14,7 +14,7 @@ function UserField({ userName }: { userName: string }) {
   })
   if (loading) return <Loading />
   if (error) return <h2>{error.message}</h2>
-  if (!data) return <h2>No user found </h2>
+  if (!data) return <h2>Nėra tokio vartotojo </h2>
   const {
     avatarUrl,
     name,

@@ -13,7 +13,6 @@ const ForkedRepos = ({ repositories }: { repositories: Repository[] }) => {
 
   const chartConfig = {
     repo: {
-      label: 'Forked',
       color: '#1cbb74',
     },
   } satisfies ChartConfig
